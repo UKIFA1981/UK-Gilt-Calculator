@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gilt Explorer — UK Government Bonds</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="mark">G</span>
+      Gilt Explorer <small>UK government bonds</small>
+    </a>
+    <span class="spacer"></span>
+    <span class="asof">Prices as of <b id="asof">—</b></span>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <h1>UK Conventional Gilts</h1>
+    <p>Every conventional gilt currently in issue, with the latest reference prices and yields.
+       Click any column heading to sort. Click a gilt to model an investment.</p>
+  </div>
+
+  <div class="toolbar">
+    <div class="search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input id="search" type="search" placeholder="Search by name, ticker or maturity year…" autocomplete="off">
+    </div>
+    <div class="seg" id="maturityFilter">
+      <button data-band="all" class="active">All</button>
+      <button data-band="short">Short &lt;7y</button>
+      <button data-band="medium">Medium 7–15y</button>
+      <button data-band="long">Long 15y+</button>
+    </div>
+    <span class="count" id="count"></span>
+  </div>
+
+  <div class="table-card">
+    <div class="table-scroll">
+      <table class="gilts">
+        <thead>
+          <tr id="head"></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <p class="notes" id="notes"></p>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
